@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
+<xbel version="1.0">
+<!--- highestId :200: for Floccus bookmark sync browser extension -->
+
+<bookmark href="https://outlook.office.com/mail/inbox/" id="1">
+  <title>Mail</title>
+</bookmark>
+<bookmark href="https://www.cse-icon.com/" id="2">
+  <title>CSE ICON</title>
+</bookmark>
+<bookmark href="https://aldridge.deskdirector.com/portal/v2/request-support" id="3">
+  <title>IT  Portal</title>
+</bookmark>
+<bookmark href="https://github.com/cse-icon" id="4">
+  <title>Github</title>
+</bookmark>
+<folder id="9">
+  <title>HR</title>
+  <bookmark href="https://www.advantageengagement.com/p_index.php?id_division=d00&amp;amp;id_module=m000" id="13">
+    <title>Life Assistance Program</title>
+  </bookmark>
+  <bookmark href="https://ess.paylocity.com/" id="14">
+    <title>Paylocity</title>
+  </bookmark>
+  <bookmark href="https://www.massmutual.com/dashboard/" id="15">
+    <title>Empower Retirement RetireSmart</title>
+  </bookmark>
+  <bookmark href="https://participant.empower-retirement.com/participant/home/#/dashboard/retirement-income" id="16">
+    <title>Empower Retirement</title>
+  </bookmark>
+  <folder id="17">
+    <title>CORE</title>
+    <bookmark href="https://wap140.bqecore.com/webapp/Home/Dashboard" id="38">
+      <title>BQE Core</title>
+    </bookmark>
+    <bookmark href="https://wap1-01.bqecore.com/webapp/TimeCard/TimeCard" id="39">
+      <title>Core TimeCard</title>
+    </bookmark>
+    <bookmark href="https://wap1-01.bqecore.com/webapp/Home/Dashboard" id="40">
+      <title>CORE Dashboard</title>
+    </bookmark>
+    <bookmark href="https://api-developer.bqecore.com/webapp/Apps/Index" id="41">
+      <title>Core Developer Portal</title>
+    </bookmark>
+  </folder>
+  <bookmark href="http://bqecore.com/" id="18">
+    <title>BQE Core</title>
+  </bookmark>
+</folder>
+<folder id="5">
+  <title>Weather</title>
+  <bookmark href="https://www.msn.com/en-us/weather/" id="6">
+    <title>Weather</title>
+  </bookmark>
+  <bookmark href="https://www.forecastadvisor.com/Colorado/Littleton/80125/" id="7">
+    <title>Weather Forecast</title>
+  </bookmark>
+  <bookmark href="https://www.wunderground.com/weather/us/co/highlands-ranch/KCOLITTL450" id="8">
+    <title>WeatherUndergroud</title>
+  </bookmark>
+</folder>
+<folder id="11">
+  <title>Tools</title>
+  <folder id="21">
+    <title>AI</title>
+    <bookmark href="https://chatgpt.com/?model=auto" id="42">
+      <title>ChatGPT</title>
+    </bookmark>
+    <folder id="43">
+      <title>Claude</title>
+      <bookmark href="https://platform.claude.com/settings/keys" id="89">
+        <title>API Keys | Claude Platform</title>
+      </bookmark>
+      <bookmark href="https://claude.ai/new" id="90">
+        <title>Claude</title>
+      </bookmark>
+      <bookmark href="https://platform.claude.com/docs/en/about-claude/pricing" id="91">
+        <title>Pricing - Claude API Docs</title>
+      </bookmark>
+      <bookmark href="https://code.claude.com/docs/en/overview" id="92">
+        <title>Claude Code overview - Claude Code Docs</title>
+      </bookmark>
+    </folder>
+    <folder id="44">
+      <title>MCP</title>
+      <bookmark href="https://github.com/MarkusPfundstein/mcp-obsidian" id="93">
+        <title>MarkusPfundstein/mcp-obsidian: MCP server that interacts with Obsidian via the Obsidian rest API community plugin</title>
+      </bookmark>
+    </folder>
+    <folder id="45">
+      <title>Dimension</title>
+      <bookmark href="https://jonjon.ai/" id="94">
+        <title>jonjon AI</title>
+      </bookmark>
+      <bookmark href="https://www.genspark.ai/" id="95">
+        <title>Genspark - Your All-in-One AI Workspace</title>
+      </bookmark>
+    </folder>
+    <folder id="46">
+      <title>SpaceXSI</title>
+      <bookmark href="https://cursor.com/agents" id="96">
+        <title>Cursor</title>
+      </bookmark>
+      <bookmark href="https://grok.com/" id="97">
+        <title>Grok Bot</title>
+      </bookmark>
+    </folder>
+    <folder id="47">
+      <title>Meta</title>
+      <bookmark href="https://muse.ai/" id="98">
+        <title>Muse</title>
+      </bookmark>
+    </folder>
+    <folder id="48">
+      <title>Nous</title>
+      <bookmark href="https://portal.nousresearch.com/" id="99">
+        <title>Nous Portal</title>
+      </bookmark>
+    </folder>
+  </folder>
+  <bookmark href="https://www.drawio.com/" id="22">
+    <title>draw.io</title>
+  </bookmark>
+  <bookmark href="https://dellwindowsreinstallationguide.com/bypass-oem-slp-key/" id="23">
+    <title>Windows Keys</title>
+  </bookmark>
+  <bookmark href="https://www.reddit.com/r/microsoftsoftwareswap/wiki/softwaredownloads" id="24">
+    <title>Windows Downloads</title>
+  </bookmark>
+  <bookmark href="https://pomofocus.io/" id="25">
+    <title>PomoFocus</title>
+  </bookmark>
+  <bookmark href="https://www.nytimes.com/games/digits" id="26">
+    <title>Digits</title>
+  </bookmark>
+  <bookmark href="https://regex101.com/" id="27">
+    <title>regex101: build, test, and debug regex</title>
+  </bookmark>
+  <bookmark href="https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf" id="28">
+    <title>VSCode Shortcuts</title>
+  </bookmark>
+  <bookmark href="https://lt-117.ratfish-danio.ts.net:10000/?folder=/C%3A/Users/davin.ross/Dev" id="29">
+    <title>Dev - Visual Studio Code</title>
+  </bookmark>
+</folder>
+<folder id="12">
+  <title>Projects</title>
+  <folder id="30">
+    <title>Ascent Resources</title>
+    <bookmark href="https://ascentresources.delinea.app/view/home" id="49">
+      <title>Home - Delinea</title>
+    </bookmark>
+    <bookmark href="https://ascentresources.app.box.com/folder/135123261164" id="50">
+      <title>Box</title>
+    </bookmark>
+    <bookmark href="https://horizon.ascentresources.com/portal/webclient/#/launchitems" id="51">
+      <title>VMware Horizon</title>
+    </bookmark>
+    <folder id="52">
+      <title>Archive</title>
+      <bookmark href="https://app.box.com/folder/135123261164" id="100">
+        <title>Box</title>
+      </bookmark>
+      <bookmark href="https://ascentresources.secretservercloud.com/app/#/secrets/1609/general" id="101">
+        <title>Secret details - Secret Server</title>
+      </bookmark>
+      <bookmark href="https://ascentresources.okta.com/app/UserHome?session_hint=AUTHENTICATED" id="102">
+        <title>Okta</title>
+      </bookmark>
+    </folder>
+  </folder>
+  <folder id="31">
+    <title>Asahi Refining</title>
+    <bookmark href="https://rmmus-asahirefining.screenconnect.com/host#Access/All%20Machines%20by%20Site%1FAsahi%20Refining%20-%20Asahi%20SLC%20HMI%20and%20PLC///AccessManagement" id="53">
+      <title>ScreenConnect Remote Support Software</title>
+    </bookmark>
+    <bookmark href="https://home.connectwise.com/" id="54">
+      <title>ConnectWise Home</title>
+    </bookmark>
+    <bookmark href="https://admin.us3.swi-dre.com/sso/no_access.php?reason=-16" id="55">
+      <title>Dameware Remote Everywhere</title>
+    </bookmark>
+    <bookmark href="https://asahirefining.sharepoint.com/:x:/s/CanaryProject/EZ2Z5eUK9VtOrSjRJjeSTXoBrj5x24mLvZTzMwXYlZnf8Q?e=OeKQyq&amp;ovuser=7ec28f6f-6cb3-44d0-9463-face3536b146%2Cdavin.ross%40cse-icon.com&amp;clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNTA3MTcxNDgxMiIsIkhhc0ZlZGVyYXRlZFVzZXIiOnRydWV9" id="56">
+      <title>250805 Asahi Alarm event list_V1.xlsx</title>
+    </bookmark>
+    <bookmark href="https://asahirefining.sharepoint.com/:x:/s/CanaryProject/EZ2Z5eUK9VtOrSjRJjeSTXoBrj5x24mLvZTzMwXYlZnf8Q?e=OeKQyq&amp;ovuser=7ec28f6f-6cb3-44d0-9463-face3536b146%2Cdavin.ross%40cse-icon.com&amp;clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNTA4MTUwMDcxNyIsIkhhc0ZlZGVyYXRlZFVzZXIiOnRydWV9" id="57">
+      <title>250805 Asahi Alarm event list_V1.xlsx</title>
+    </bookmark>
+    <bookmark href="https://asahirefining.sharepoint.com/sites/CanaryProject/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FCanaryProject%2FShared%20Documents%2F%2DGeneral%2D%2FInformation%20for%20system%20integrator&amp;viewid=f187f862%2D2d1d%2D4069%2D889c%2D4310a8a2b816&amp;p=true&amp;ct=1757002315433&amp;or=Teams%2DHL&amp;ga=1&amp;LOF=1" id="58">
+      <title>Canary Project - Documents - Information for system integrator - All Documents</title>
+    </bookmark>
+    <bookmark href="https://usscv-canary.asahirefining.com/" id="59">
+      <title>Axiom | Powered by Canary Labs</title>
+    </bookmark>
+    <bookmark href="https://slc-pivl.asahirefining.com/PIVision/#/" id="60">
+      <title>PI Vision</title>
+    </bookmark>
+    <bookmark href="https://slc-pivl.asahirefining.com/PIVision/Admin/" id="61">
+      <title>PI Vision Admin</title>
+    </bookmark>
+    <bookmark href="https://asahirefining.sharepoint.com/sites/CanaryProject/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FCanaryProject%2FShared%20Documents%2F%2DGeneral%2D%2FInformation%20for%20system%20integrator&amp;viewid=f187f862%2D2d1d%2D4069%2D889c%2D4310a8a2b816&amp;p=true&amp;ct=1764183360717&amp;or=Teams%2DHL&amp;ga=1" id="62">
+      <title>Canary Project - Information for system integrator - All Documents</title>
+    </bookmark>
+    <bookmark href="https://rmmus-asahirefining.screenconnect.com/host#Access/All%20Machines%20by%20Site//ee0a0751-a2f0-4d77-be07-056c0f01369b/AccessManagement" id="110">
+      <title>ScreenConnect Remote Support Software</title>
+    </bookmark>
+  </folder>
+  <folder id="32">
+    <title>Chord</title>
+    <bookmark href="https://chordenergy.cloud.com/Citrix/StoreWeb/#/home" id="63">
+      <title>Citrix Workspace</title>
+    </bookmark>
+    <bookmark href="https://dev.azure.com/ChordEnergy/CanaryLabs" id="64">
+      <title>Devops</title>
+    </bookmark>
+    <bookmark href="https://portal.azure.com/#@enerplus.onmicrosoft.com/resource/subscriptions/bb7e24fb-d84d-48cb-9287-f974c6127646/resourceGroups/azr-rg-fusion-adx-p01/providers/Microsoft.Kusto/clusters/decenerplusv2fp/overview" id="65">
+      <title>decenerplusv2fp</title>
+    </bookmark>
+    <bookmark href="https://chordenergy.sharepoint.com/:x:/s/ChordInnovation-1_Metadata/EYKp4uojvJ9LqG5ZQ9sCBqMBLG0qHdbYtbpJ4I_4vnT4-g?e=EZlb7j&amp;wdOrigin=TEAMS-MAGLEV.p2p_ns.rwc&amp;wdExp=TEAMS-TREATMENT&amp;wdhostclicktime=1755198401352&amp;web=1" id="66">
+      <title>Metadata Objective Tracker.xlsx</title>
+    </bookmark>
+    <bookmark href="https://chordenergy.sharepoint.com/:x:/s/ChordInnovation-1_Metadata/EYKp4uojvJ9LqG5ZQ9sCBqMBLG0qHdbYtbpJ4I_4vnT4-g?e=MRp8RC" id="67">
+      <title>Metadata Objective Tracker.xlsx</title>
+    </bookmark>
+    <bookmark href="https://chordenergy.sharepoint.com/:x:/r/sites/ChordInnovation-Historian/_layouts/15/Doc.aspx?sourcedoc=%7B7e8e7a01-49f9-4bc2-9398-13d59b1a23ba%7D&amp;action=default&amp;CID=e1b6a32f-3e38-4317-be62-6bafacae4e7a&amp;_SRM=2%3AS%3A80" id="68">
+      <title>Historian_UAT.xlsx</title>
+    </bookmark>
+    <bookmark href="https://www.fwmurphy-iot.com/dashboard/home?id=2508-500109" id="69">
+      <title>Dashboard - M-LINK Connect</title>
+    </bookmark>
+  </folder>
+  <folder id="33">
+    <title>Crescent/Javelin</title>
+    <bookmark href="https://javelinep.cloud.com/Citrix/StoreWeb/#/login" id="70">
+      <title>Citrix Workspace</title>
+    </bookmark>
+    <bookmark href="https://hq-canary-02.ad.javelinep.com/" id="71">
+      <title>Axiom</title>
+    </bookmark>
+  </folder>
+  <folder id="34">
+    <title>DTM</title>
+    <bookmark href="https://nccview.nugenautomation.com/RDWeb/WebClient/" id="72">
+      <title>Nugen</title>
+    </bookmark>
+    <bookmark href="https://nccview2.nugenautomation.com/RDWeb/WebClient/" id="73">
+      <title>Nugen 2</title>
+    </bookmark>
+    <bookmark href="https://outlook.office.com/mail/dtmpisupport@cse-icon.com/" id="74">
+      <title>Mail - DTM PI Support - Outlook</title>
+    </bookmark>
+    <bookmark href="https://client.wvd.microsoft.com/arm/webclient/index.html" id="75">
+      <title>Remote Desktop Web Client</title>
+    </bookmark>
+    <bookmark href="https://dtmidstream.sharepoint.com/:x:/r/sites/PIHistorian/_layouts/15/Doc.aspx?sourcedoc=%7BD9D184FF-50EF-429D-8A13-087E502BED30%7D&amp;file=2026%20PI%20Request%20List.xlsx&amp;action=default&amp;mobileredirect=true" id="76">
+      <title>2026 PI Request List.xlsx</title>
+    </bookmark>
+    <folder id="77">
+      <title>Archive</title>
+      <bookmark href="https://dtmidstream.sharepoint.com/:x:/r/sites/PIHistorian/_layouts/15/Doc.aspx?sourcedoc=%7B1F6D9332-A050-4F08-92E3-4D3B5B519029%7D&amp;file=PI%20Requests%20List.xlsx&amp;wdLOR=c07886213-9C92-4032-A1E1-D8669E26DBE5&amp;action=default&amp;mobileredirect=true" id="103">
+        <title>PI Requests List.xlsx</title>
+      </bookmark>
+      <bookmark href="https://dtmidstream.sharepoint.com/:x:/r/sites/PIHistorian/_layouts/15/Doc.aspx?sourcedoc=%7BB2DFD764-5E19-4441-9C4C-F58D3F1554BF%7D&amp;file=PI%20Site%20List.xlsx&amp;wdLOR=cF50B61EC-8B76-4DA3-9859-617EF725352D&amp;action=default&amp;mobileredirect=true" id="104">
+        <title>PI Site List.xlsx</title>
+      </bookmark>
+    </folder>
+  </folder>
+  <folder id="35">
+    <title>Enerflex</title>
+    <bookmark href="https://myapps.enerflex.com/Citrix/CA-CIDCWeb/" id="78">
+      <title>Citrix Workspace</title>
+    </bookmark>
+  </folder>
+  <folder id="36">
+    <title>Voyager</title>
+    <bookmark href="https://login.cloud.com/signin/totp?session=70820ac7-2242-4dcf-a7d2-f2cd51de72d1" id="79">
+      <title>Citrix Secure Sign In</title>
+    </bookmark>
+    <bookmark href="https://midstreamintegrity.cloud.com/Citrix/StoreWeb/#/home" id="80">
+      <title>Citrix Workspace</title>
+    </bookmark>
+    <bookmark href="https://canary.voyagermidstream.com/" id="81">
+      <title>Axiom</title>
+    </bookmark>
+    <bookmark href="https://scada.midstreamintegrity.com:463/" id="82">
+      <title>GeoSCADA VirtualViewX</title>
+    </bookmark>
+    <bookmark href="https://console.jumpcloud.com/userconsole#/" id="83">
+      <title>JumpCloud User Portal</title>
+    </bookmark>
+    <bookmark href="https://auth.sharefile.io/midstreamintegrity/login?returnUrl=%2fconnect%2fauthorize%2fcallback%3fclient_id%3dDzi4UPUAg5l8beKdioecdcnmHUTWWln6%26state%3drGKiN0zova9GsRpq6YqShA--%26acr_values%3dtenant%253Amidstreamintegrity%26response_type%3dcode%26redirect_uri%3dhttps%253A%252F%252Fmidstreamintegrity.sharefile.com%252Flogin%252Foauthlogin%26scope%3dsharefile%253Arestapi%253Av3%2520sharefile%253Arestapi%253Av3-internal%2520offline_access%2520openid" id="84">
+      <title>ShareFile - Sign In</title>
+    </bookmark>
+    <folder id="85">
+      <title>VPN</title>
+      <bookmark href="https://documentation.meraki.com/SASE_and_SD-WAN/MX/Design_and_Configure/Configuration_Guides/Client_VPN/Client_VPN_OS_Configuration" id="105">
+        <title>Client VPN OS Configuration - Cisco Meraki Documentation</title>
+      </bookmark>
+      <bookmark href="https://gp1.midstreamintegrity.com/global-protect/login.esp" id="106">
+        <title>GlobalProtect Portal</title>
+      </bookmark>
+    </folder>
+  </folder>
+  <folder id="37">
+    <title>Archive</title>
+    <folder id="86">
+      <title>Callon</title>
+      <bookmark href="https://app.asana.com/0/home/1206142642603448" id="107">
+        <title>Asana</title>
+      </bookmark>
+    </folder>
+    <folder id="87">
+      <title>Murphy</title>
+      <bookmark href="https://murphy.canarylabs.online/#SAML=false" id="108">
+        <title>Axiom | Canary Labs</title>
+      </bookmark>
+    </folder>
+    <folder id="88">
+      <title>Crestwood</title>
+      <bookmark href="https://crestwood.sharefile.com/home/shared/fobaef9c-c6e4-48a2-b397-53e174890c57" id="109">
+        <title>ShareFile - Crestwood</title>
+      </bookmark>
+    </folder>
+  </folder>
+</folder>
+<folder id="136">
+  <title>Software</title>
+  <bookmark href="https://app.powerbi.com/home" id="137">
+    <title>Power BI</title>
+  </bookmark>
+  <folder id="138">
+    <title>AVEVA</title>
+    <bookmark href="https://softwaresupportsp.aveva.com/en-US/globalsearch?q=%25s&amp;module=All" id="147">
+      <title>AVEVA | Customer Support Portal - Global Search | Search all the result from different sources in one place</title>
+    </bookmark>
+    <bookmark href="https://community.aveva.com/" id="148">
+      <title>AVEVA Community</title>
+    </bookmark>
+    <bookmark href="https://docs.osisoft.com/" id="149">
+      <title>OSIsoft Docs</title>
+    </bookmark>
+    <bookmark href="https://partners.osisoft.com/s/" id="150">
+      <title>OSIsoft Partners</title>
+    </bookmark>
+    <bookmark href="https://feedback.osisoft.com/" id="151">
+      <title>OSIsoft Feedback</title>
+    </bookmark>
+    <bookmark href="https://learning.osisoft.com/" id="152">
+      <title>OSI Learning</title>
+    </bookmark>
+    <bookmark href="https://pisystem.feedback.aveva.com/ideas" id="153">
+      <title>AVEVA™ PI System™ Feedback Portal</title>
+    </bookmark>
+    <bookmark href="https://techsupport.osisoft.com/Products/PI-Interfaces-and-PI-Connectors" id="154">
+      <title>PI Interfaces and PI Connectors</title>
+    </bookmark>
+    <bookmark href="https://cseicon-wus.advancedanalytics.connect.aveva.com/launchpad" id="155">
+      <title>Launchpad | CSE ICON, Inc.</title>
+    </bookmark>
+    <bookmark href="https://github.com/aveva" id="156">
+      <title>AVEVA · GitHub</title>
+    </bookmark>
+    <folder id="182">
+      <title>UGs</title>
+      <bookmark href="https://docs.osisoft.com/bundle/pi-interface-for-modbus-ethernet-plc/page/_sk_pi-point-configuration.html" id="189">
+        <title>Modbus</title>
+      </bookmark>
+      <bookmark href="https://docs.osisoft.com/bundle/pi-interface-for-opc-da/page/pi-point-configuration-for-pi-interface-for-opc-da.html" id="190">
+        <title>OPC DA</title>
+      </bookmark>
+      <bookmark href="https://docs.osisoft.com/bundle/pi-to-pi-interface/page/_sk_point-attributes.html" id="191">
+        <title>PItoPI</title>
+      </bookmark>
+      <bookmark href="https://customers.osisoft.com/s/knowledgearticle?knowledgeArticleUrl=000034537" id="192">
+        <title>UA Delete Tags</title>
+      </bookmark>
+      <bookmark href="https://docs.aveva.com/bundle/pi-interface-for-universal-file-and-stream-loading-ufl/page/pi-interface-for-universal-file-and-stream-loading-ufl.html" id="193">
+        <title>PI Interface for UFL 3.6.7</title>
+      </bookmark>
+      <folder id="194">
+        <title>Vision</title>
+        <bookmark href="https://docs.aveva.com/bundle/pi-processbook-to-pi-vision-migration-utility/page/1012356.html" id="199">
+          <title>Feature Comparison: PI ProcessBook &amp; PI Vision</title>
+        </bookmark>
+      </folder>
+    </folder>
+    <folder id="183">
+      <title>Edge</title>
+      <folder id="195">
+        <title>Adapters</title>
+        <bookmark href="https://osicdn.blob.core.windows.net/learningcontent/Online%20Course%20Workbooks/PI%20Adapters%20-%20PI%20System%20Ingress.pdf" id="200">
+          <title>PI Adapters</title>
+        </bookmark>
+      </folder>
+      <bookmark href="https://datahub.connect.aveva.com/tenant/b9b65358-0121-4171-b6ca-731894e9f098/dashboard" id="196">
+        <title>Data Hub</title>
+      </bookmark>
+      <bookmark href="https://connect.aveva.com/#/account/home" id="197">
+        <title>AVEVA Connect</title>
+      </bookmark>
+      <bookmark href="https://partners.aveva.com/English/Partner/home.aspx" id="198">
+        <title>AVEVA Partner Platform | Partner - Home</title>
+      </bookmark>
+    </folder>
+  </folder>
+  <folder id="139">
+    <title>Canary</title>
+    <bookmark href="https://canarylabs.zendesk.com/hc/en-us/requests" id="157">
+      <title>Canary Labs Support Tickets</title>
+    </bookmark>
+    <bookmark href="https://helpcenter.canarylabs.com/category/kb" id="158">
+      <title>Canary KBs</title>
+    </bookmark>
+    <bookmark href="https://canarylabs.com/" id="159">
+      <title>Canary Home</title>
+    </bookmark>
+    <bookmark href="https://helpcenter.canarylabs.com/" id="160">
+      <title>Canary Community</title>
+    </bookmark>
+    <bookmark href="https://ftp.canarylabs.com/?u=EfWd&amp;p=6XWr" id="161">
+      <title>Canary FTP</title>
+    </bookmark>
+    <bookmark href="https://info.canarylabs.com/ignition-module-download" id="162">
+      <title>Ignition Module</title>
+    </bookmark>
+    <bookmark href="https://helpcenter.canarylabs.com/t/x2hj71z/minimum-hardware-specs-for-the-canary-system" id="163">
+      <title>Minimum Hardware Specs for the Canary System - Getting Started - Canary Community</title>
+    </bookmark>
+    <bookmark href="https://axiomscripting.canarylabs.com/22.3/html/02e2ecc3-bb69-456b-878f-bf162a8081c0.htm#!" id="164">
+      <title>Axiom Scripting</title>
+    </bookmark>
+    <bookmark href="https://writeapi.canarylabs.com/25.3/" id="165">
+      <title>Canary Labs | Store and Forward Web API Documentation</title>
+    </bookmark>
+    <bookmark href="https://readapi.canarylabs.com/24.1/" id="166">
+      <title>Canary Labs | Views Web API Documentation</title>
+    </bookmark>
+    <bookmark href="https://dev.azure.com/CanaryLabsCollab/Canary%20Parasyn/_git/CanaryGeoScadaCollector/commits" id="184">
+      <title>Canary Devops - Parasyn</title>
+    </bookmark>
+    <bookmark href="https://helpcenter.canarylabs.com/t/g9yfymb/available-functions-of-the-calculation-server-version-25" id="185">
+      <title>Available Functions of the Calculation Server (version 25) - Calculation Server - Canary Community</title>
+    </bookmark>
+    <bookmark href="https://helpcenter.canarylabs.com/t/83yfylt/aggregate-list-version-25" id="186">
+      <title>Aggregate List (version 25) - Excel Add-in - Canary Community</title>
+    </bookmark>
+    <bookmark href="https://reference.opcfoundation.org/Core/Part13/v105/docs/" id="187">
+      <title>UA Part 13: Aggregates</title>
+    </bookmark>
+    <bookmark href="https://helpcenter.canarylabs.com/category/distributor-release-links" id="188">
+      <title>Distributor Release Links - Roadmap &amp; Releases - Canary Community</title>
+    </bookmark>
+  </folder>
+  <folder id="140">
+    <title>Rockwell</title>
+    <bookmark href="https://rockwellautomation.custhelp.com/" id="167">
+      <title>Rockwell Support</title>
+    </bookmark>
+    <bookmark href="https://activate.rockwellautomation.com/" id="168">
+      <title>Product Activations</title>
+    </bookmark>
+    <bookmark href="https://compatibility.rockwellautomation.com/" id="169">
+      <title>Compatibility</title>
+    </bookmark>
+  </folder>
+  <folder id="141">
+    <title>Dell</title>
+    <bookmark href="http://www.dellauction.com/" id="170">
+      <title>Dell Auction</title>
+    </bookmark>
+    <bookmark href="http://www.dell.com/" id="171">
+      <title>Dell</title>
+    </bookmark>
+    <bookmark href="http://www.dell.com/support/home" id="172">
+      <title>Support.Dell.Com</title>
+    </bookmark>
+  </folder>
+  <folder id="142">
+    <title>dataPARC</title>
+    <bookmark href="https://community.dataparcsolutions.com/index.php" id="173">
+      <title>dataPARC Community</title>
+    </bookmark>
+    <bookmark href="https://kb.dataparc.com/docs" id="174">
+      <title>dataPARC KBs</title>
+    </bookmark>
+  </folder>
+  <folder id="143">
+    <title>Aperio</title>
+    <bookmark href="https://aperio.atlassian.net/wiki/spaces/KB/overview" id="175">
+      <title>Knowledge Base</title>
+    </bookmark>
+    <bookmark href="https://aperio.atlassian.net/wiki/spaces/KB/pages/60850178/DataWise+Training+Outline" id="176">
+      <title>DataWise Training Outline</title>
+    </bookmark>
+  </folder>
+  <folder id="144">
+    <title>Tycho Data</title>
+    <bookmark href="https://experience.tychodata.com/reports" id="177">
+      <title>Osprey</title>
+    </bookmark>
+  </folder>
+  <folder id="145">
+    <title>Dell</title>
+    <bookmark href="http://www.dellauction.com/" id="178">
+      <title>Dell Auction</title>
+    </bookmark>
+    <bookmark href="http://www.dell.com/" id="179">
+      <title>Dell</title>
+    </bookmark>
+    <bookmark href="http://www.dell.com/support/home" id="180">
+      <title>Support.Dell.Com</title>
+    </bookmark>
+  </folder>
+  <folder id="146">
+    <title>GeoSCADA</title>
+    <bookmark href="https://github.com/GeoSCADA/Sample-DataFeeder" id="181">
+      <title>GitHub - GeoSCADA/Sample-DataFeeder: Simple data feed from Geo SCADA</title>
+    </bookmark>
+  </folder>
+</folder>
+<folder id="10">
+  <title>Audio</title>
+  <bookmark href="https://mynoise.net/" id="19">
+    <title>White Noise</title>
+  </bookmark>
+  <bookmark href="https://earth.fm/" id="20">
+    <title>Home - earth.fm</title>
+  </bookmark>
+</folder>
+<folder id="117">
+  <title>Microsoft</title>
+  <bookmark href="https://portal.azure.com/#home" id="118">
+    <title>Azure</title>
+  </bookmark>
+  <bookmark href="https://planner.cloud.microsoft/webui/plan/MPxDNBMSqki7ZXieD1nsQGUAGMeN/view/board?tid=7ec28f6f-6cb3-44d0-9463-face3536b146" id="119">
+    <title>Planner</title>
+  </bookmark>
+  <bookmark href="https://make.powerautomate.com/environments/Default-7ec28f6f-6cb3-44d0-9463-face3536b146/home" id="120">
+    <title>Microsoft Power Automate | Home</title>
+  </bookmark>
+  <folder id="121">
+    <title>SharePoint</title>
+    <bookmark href="https://cseiconusa.sharepoint.com/" id="126">
+      <title>SharePoint</title>
+    </bookmark>
+    <bookmark href="https://cseiconusa.sharepoint.com/Technologies/Forms/AllItems.aspx?ovuser=7ec28f6f-6cb3-44d0-9463-face3536b146%2Cdavin%2Eross%40cse-icon%2Ecom&amp;OR=Teams-HL&amp;CT=1719844885609&amp;clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDA1MzEwMTQyMSJ9" id="127">
+      <title>SharePoint - Tech</title>
+    </bookmark>
+    <bookmark href="https://cseiconusa.sharepoint.com/sites/RealTimeDataPractice/Shared%20Documents/Forms/AllItems.aspx?newTargetListUrl=%2Fsites%2FRealTimeDataPractice%2FShared%20Documents&amp;viewpath=%2Fsites%2FRealTimeDataPractice%2FShared%20Documents%2FForms%2FAllItems%2Easpx&amp;id=%2Fsites%2FRealTimeDataPractice%2FShared%20Documents%2FTechnical%20Library%2FCustomers&amp;viewid=ed124f31%2D310c%2D4bae%2Dbc5b%2D0cc37de30f7f" id="128">
+      <title>RealTimeDataPractice - Customers - All Documents</title>
+    </bookmark>
+    <bookmark href="https://cseiconusa.sharepoint.com/sites/support.alerts.team/Lists/Teams%20Channels%20by%20Email%20Sender/AllItems.aspx" id="129">
+      <title>Support Alerts - Email Routing - All Items</title>
+    </bookmark>
+    <bookmark href="https://cseiconusa.sharepoint.com/sites/OfficeAdmin/Shared%20Documents/Forms/AllItems.aspx?d=w399965ba744e4097a2281669249062e6&amp;csf=1&amp;web=1&amp;e=R7NF87&amp;ovuser=7ec28f6f-6cb3-44d0-9463-face3536b146%2Cdavin%2Eross%40cse-icon%2Ecom&amp;TeamsCID=b283cd9f-ce6d-4564-9f65-e3a6895e2aed&amp;OR=Teams-HL&amp;CT=1796934660145&amp;clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjExMDEwMDcyNiIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&amp;CID=3c3d57a2-30d2-0001-9074-ef28a2c30d5b&amp;cidOR=SPO&amp;FolderCTID=0x012000324A2B8636EABB4C88F4B0CE3E44F586&amp;id=%2Fsites%2FOfficeAdmin%2FShared%20Documents%2FQuotes" id="130">
+      <title>Administration - Documents</title>
+    </bookmark>
+  </folder>
+  <bookmark href="https://m365.cloud.microsoft/?auth=2" id="122">
+    <title>Home</title>
+  </bookmark>
+  <bookmark href="https://cseiconusa-my.sharepoint.com/personal/davin_ross_cse-icon_com/_layouts/15/Doc.aspx?sourcedoc={68d12e0e-a5d0-4833-9419-a9ce534028fd}&amp;action=edit&amp;wd=target%28Projects%2FDT%20Midstream.one%7C4f6f8456-ce77-41f2-8322-ac831d0b94be%2FW10%20Project%7C6bb036d5-1890-458e-9d9b-f9afef827299%2F%29&amp;wdorigin=NavigationUrl" id="123">
+    <title>OneNote</title>
+  </bookmark>
+  <folder id="124">
+    <title>Azure</title>
+    <bookmark href="https://portal.azure.com/#@cse-icon.com/resource/subscriptions/291cb758-d2ff-44bc-b157-1b16a56f45d0/resourceGroups/CodeSigning/providers/Microsoft.CodeSigning/codeSigningAccounts/CseIcon-CodeSigning/overview" id="131">
+      <title>CseIcon-CodeSigning - Microsoft Azure</title>
+    </bookmark>
+  </folder>
+  <folder id="125">
+    <title>Power Automate</title>
+    <bookmark href="https://make.powerautomate.com/environments/Default-7ec28f6f-6cb3-44d0-9463-face3536b146/solutions/~preferred/flows/24e518fd-7db3-f011-bbd3-6045bd0aa83d/details" id="132">
+      <title>Email Routing</title>
+    </bookmark>
+  </folder>
+</folder>
+<folder id="112">
+  <title>Dell</title>
+  <bookmark href="http://www.dellauction.com/" id="113">
+    <title>Dell Auction</title>
+  </bookmark>
+  <bookmark href="http://www.dell.com/" id="114">
+    <title>Dell</title>
+  </bookmark>
+  <bookmark href="http://www.dell.com/support/home" id="115">
+    <title>Support.Dell.Com</title>
+  </bookmark>
+</folder>
+<folder id="133">
+  <title>VMs</title>
+  <bookmark href="https://lt-117.ratfish-danio.ts.net:8443/guacamole/#/" id="134">
+    <title>Apache Guacamole</title>
+  </bookmark>
+  <bookmark href="https://dev-canary/" id="135">
+    <title>dev-canary</title>
+  </bookmark>
+</folder>
+<bookmark href="https://us.devolutions.app/5385e254-9d8d-4061-a308-6b782f148227/assets/d0c23eb3-8d29-42ee-bfb1-e5d55d88dc1a/ea85a50d-55a1-4a3a-9a87-8f7107a6b192/dashboard" id="111">
+  <title>Devolutions Cloud - Vault</title>
+</bookmark>
+<bookmark href="https://cseicon-licensing-portal.azurewebsites.net/" id="116">
+  <title>License Portal</title>
+</bookmark>
+</xbel>
