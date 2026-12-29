@@ -451,9 +451,6 @@
     <bookmark href="https://helpcenter.canarylabs.com/category/distributor-release-links" id="188">
       <title>Distributor Release Links - Roadmap &amp; Releases - Canary Community</title>
     </bookmark>
-    <bookmark href="https://support.cse-icon.com/scp/index.php" id="201">
-      <title>osTicket</title>
-    </bookmark>
   </folder>
   <folder id="140">
     <title>Rockwell</title>
@@ -605,5 +602,8 @@
 </bookmark>
 <bookmark href="https://cseicon-licensing-portal.azurewebsites.net/" id="116">
   <title>License Portal</title>
+</bookmark>
+<bookmark href="https://support.cse-icon.com/scp/index.php" id="201">
+  <title>osTicket</title>
 </bookmark>
 </xbel>
