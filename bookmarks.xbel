@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :200: for Floccus bookmark sync browser extension -->
+<!--- highestId :201: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://outlook.office.com/mail/inbox/" id="1">
   <title>Mail</title>
@@ -450,6 +450,9 @@
     </bookmark>
     <bookmark href="https://helpcenter.canarylabs.com/category/distributor-release-links" id="188">
       <title>Distributor Release Links - Roadmap &amp; Releases - Canary Community</title>
+    </bookmark>
+    <bookmark href="https://support.cse-icon.com/scp/index.php" id="201">
+      <title>osTicket</title>
     </bookmark>
   </folder>
   <folder id="140">
