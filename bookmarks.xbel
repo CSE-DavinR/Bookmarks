@@ -475,6 +475,15 @@
     <bookmark href="http://www.dell.com/support/home" id="172">
       <title>Support.Dell.Com</title>
     </bookmark>
+    <bookmark href="http://www.dellauction.com/" id="178">
+      <title>Dell Auction</title>
+    </bookmark>
+    <bookmark href="http://www.dell.com/" id="179">
+      <title>Dell</title>
+    </bookmark>
+    <bookmark href="http://www.dell.com/support/home" id="180">
+      <title>Support.Dell.Com</title>
+    </bookmark>
   </folder>
   <folder id="142">
     <title>dataPARC</title>
@@ -502,15 +511,6 @@
   </folder>
   <folder id="145">
     <title>Dell</title>
-    <bookmark href="http://www.dellauction.com/" id="178">
-      <title>Dell Auction</title>
-    </bookmark>
-    <bookmark href="http://www.dell.com/" id="179">
-      <title>Dell</title>
-    </bookmark>
-    <bookmark href="http://www.dell.com/support/home" id="180">
-      <title>Support.Dell.Com</title>
-    </bookmark>
   </folder>
   <folder id="146">
     <title>GeoSCADA</title>
